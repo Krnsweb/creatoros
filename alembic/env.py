@@ -4,7 +4,10 @@ from sqlalchemy import engine_from_config
 from sqlalchemy import pool
 from app.database import Base
 from app.config import settings
-from app.models import user 
+from app.models import user
+from app.models import creator_profile  # noqa: F401
+from app.models import brand_profile
+from app.models import creator_intelligence  # noqa: F401
 from alembic import context
 
 # this is the Alembic Config object, which provides
